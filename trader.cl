@@ -330,8 +330,7 @@ inline void processOnlineAlgs(int index, double capital, long microseconds, doub
 	double newTwap = twaps[index].currentNumer / (double) twaps[index].currentDenom;
 	twaps[index].max = max(newTwap, twaps[index].max);
 	twaps[index].min = min(newTwap, twaps[index].min);
-	oldMean = twaps[index].mean;
-	twaps[index].mean += (newTwap - twaps[index].mean) / (double) ++twaps[index].n;
+	twaps[index].mean += (newTwap - twaps[index].mean) / (double) tradeDurations[index].n;
 
 	if (monthlyReturns[index].nextMonth == 0)
 		monthlyReturns[index].nextMonth = getTsOfNextMonth(microseconds);

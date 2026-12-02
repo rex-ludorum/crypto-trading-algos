@@ -1587,7 +1587,7 @@ int main(int argc, char *argv[]) {
 		size_t lossesVecSize = lossesVec.size() * sizeof(losses);
 		cout << "Size of losses: " << lossesVecSize << endl;
 
-		twapsVec = vector<twap>(numCombos, {0, 0, 0, 0, 0, 0, 0, 0});
+		twapsVec = vector<twap>(numCombos, {0, 0, 0, 0, 0, 0, 0});
 		size_t twapsVecSize = twapsVec.size() * sizeof(twap);
 		cout << "Size of twaps: " << twapsVecSize << endl;
 

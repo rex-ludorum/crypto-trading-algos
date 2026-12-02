@@ -383,7 +383,6 @@ struct __attribute__((packed)) tradeRecord {
 };
 
 struct __attribute__((packed)) twap {
-	cl_int n;
 	cl_double mean;
 	cl_double max;
 	cl_double min;
